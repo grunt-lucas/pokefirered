@@ -88,3 +88,7 @@ tools/compresSmol/compresSmolTilemap
 *.fastSmol
 *.smolTM
 __pycache__
+
+# Porytiles files
+porytiles/**/config.local.yaml
+porytiles/**/*.cache.json
